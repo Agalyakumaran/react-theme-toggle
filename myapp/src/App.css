@@ -1,0 +1,15 @@
+.app {
+  text-align: center;
+  padding: 500px;
+  font-family: Arial, sans-serif;
+}
+
+.light {
+  background-color: white;
+  color: black;
+}
+
+.dark {
+  background-color: #222;
+  color: white;
+}
